@@ -1,24 +1,24 @@
-import React from "react";
-import { Link, useLocation } from "react-router-dom";
+import React from 'react'
+import { Link, useLocation } from 'react-router-dom'
 
 const Header: React.FC = () => {
-  const { pathname } = useLocation();
+  const { pathname } = useLocation()
 
   return (
     <header className="bg-accent text-white shadow-md">
-      <nav className="container mx-auto flex justify-between items-center p-4">
+      <nav className="container mx-auto flex items-center justify-between p-4">
         <h1 className="text-xl font-bold tracking-wide">Aurora Frost</h1>
         <ul className="flex gap-6">
           {[
-            { path: "/", name: "Home" },
-            { path: "/about", name: "About" },
-            { path: "/contact", name: "Contact" },
+            { path: '/', name: 'Home' },
+            { path: '/about', name: 'About' },
+            { path: '/contact', name: 'Contact' },
           ].map((link) => (
             <li key={link.path}>
               <Link
                 to={link.path}
                 className={`hover:text-primary transition ${
-                  pathname === link.path ? "underline text-primary" : ""
+                  pathname === link.path ? 'text-primary underline' : ''
                 }`}
               >
                 {link.name}
@@ -28,7 +28,7 @@ const Header: React.FC = () => {
         </ul>
       </nav>
     </header>
-  );
-};
+  )
+}
 
-export default Header;
+export default Header
