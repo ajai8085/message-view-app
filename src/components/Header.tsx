@@ -5,7 +5,7 @@ const Header: React.FC = () => {
   const { pathname } = useLocation();
 
   return (
-    <header className="bg-accent text-blue-300 shadow-md">
+    <header className="bg-accent text-white shadow-md">
       <nav className="container mx-auto flex justify-between items-center p-4">
         <h1 className="text-xl font-bold tracking-wide">Aurora Frost</h1>
         <ul className="flex gap-6">
@@ -17,8 +17,8 @@ const Header: React.FC = () => {
             <li key={link.path}>
               <Link
                 to={link.path}
-                className={`hover:text-amber-950 transition ${
-                  pathname === link.path ? "underline text-amber-950" : ""
+                className={`hover:text-primary transition ${
+                  pathname === link.path ? "underline text-primary" : ""
                 }`}
               >
                 {link.name}
