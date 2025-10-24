@@ -13,7 +13,13 @@
     "prepare": "husky"
   },
   "lint-staged": {
-    "**/*": "prettier --write --ignore-unknown"
+    "**/*.{js,jsx,ts,tsx}": [
+      "eslint --fix",
+      "prettier --write --ignore-unknown"
+    ],
+    "**/*.{json,css,md,html}": [
+      "prettier --write --ignore-unknown"
+    ]
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.16",

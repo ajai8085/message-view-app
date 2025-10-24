@@ -20,6 +20,7 @@ const App: React.FC = () => {
       </main>
 
       <Footer />
+      <Footer />
     </div>
   )
 }

@@ -3,5 +3,3 @@ dist
 build
 .env
 pnpm-lock.yaml
-*.md
-*.json
